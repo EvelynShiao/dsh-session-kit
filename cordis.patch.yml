@@ -1,3 +1,11 @@
+# dsh-session-kit bundle patch: 插入自己的行，并在同一行的 config 里声明组件开关。
+#
+# 就像 dsh-ops：一行 = 一个插件，config 里的每个键 = 插件详情页上的一个组件开关。
+# deleteTurn / easyrewrite 的服务端与浏览器半边都已物理并入本包
+# （lib/subplugins/ + lib/client.js 内的工厂），这里只暴露开关默认值。
 - insert:
     - id: dsh-session-kit
       name: dsh-session-kit
+      config:
+        deleteTurn: true
+        easyrewrite: true
